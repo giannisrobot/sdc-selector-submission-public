@@ -1,0 +1,1 @@
+EvaluationReport(tool_name='random_sample_test_selector', benchmark='sample_tests/sdc-test-data.json', test_suite_cnt=192, selection_cnt=106, time_to_initialize=0.675s, time_to_select_tests=0.221s, fault_to_selection_ratio=0.2736, diversity=0.0378)

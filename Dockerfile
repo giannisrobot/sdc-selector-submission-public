@@ -1,0 +1,11 @@
+FROM python:3.11
+
+WORKDIR /app
+
+RUN pip install grpcio-tools
+
+COPY . .
+
+ENTRYPOINT ["python", "sample_test_selector.py"]
+ENV GRPC_PORT=4545
+EXPOSE 4545
